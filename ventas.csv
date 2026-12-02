@@ -1,0 +1,45 @@
+fecha,sku,producto,canal,cantidad,precio_unitario
+2026-11-03,A001,Arroz extra 5kg,whatsapp,3,28.50
+2026-11-03,A006,Detergente 1kg,whatsapp,3,15.00
+2026-11-04,A003,Azúcar rubia 1kg,whatsapp,2,4.80
+2026-11-05,A002,Aceite vegetal 1L,tienda,2,12.00
+2026-11-05,A008,Fideo tallarín 500g,whatsapp,3,3.50
+2026-11-06,A001,Arroz extra 5kg,tienda,2,28.50
+2026-11-06,A005,Atún enlatado 170g,tienda,3,6.50
+2026-11-07,A004,Leche evaporada 400g,whatsapp,2,4.20
+2026-11-08,A003,Azúcar rubia 1kg,tienda,3,4.80
+2026-11-08,A010,Jabón de tocador x3,tienda,2,7.20
+2026-11-09,A001,Arroz extra 5kg,web,3,28.50
+2026-11-09,A006,Detergente 1kg,tienda,3,15.00
+2026-11-10,A007,Papel higiénico x4,tienda,2,8.90
+2026-11-11,A002,Aceite vegetal 1L,whatsapp,2,12.00
+2026-11-12,A001,Arroz extra 5kg,whatsapp,2,28.50
+2026-11-12,A005,Atún enlatado 170g,whatsapp,3,6.50
+2026-11-12,A008,Fideo tallarín 500g,tienda,2,3.50
+2026-11-13,A003,Azúcar rubia 1kg,whatsapp,2,4.80
+2026-11-14,A004,Leche evaporada 400g,tienda,2,4.20
+2026-11-15,A001,Arroz extra 5kg,tienda,3,28.50
+2026-11-15,A006,Detergente 1kg,web,3,15.00
+2026-11-16,A010,Jabón de tocador x3,whatsapp,3,7.20
+2026-11-17,A002,Aceite vegetal 1L,web,2,12.00
+2026-11-18,A001,Arroz extra 5kg,whatsapp,2,28.50
+2026-11-18,A007,Papel higiénico x4,whatsapp,2,8.90
+2026-11-19,A003,Azúcar rubia 1kg,web,3,4.80
+2026-11-19,A008,Fideo tallarín 500g,web,3,3.50
+2026-11-20,A005,Atún enlatado 170g,web,3,6.50
+2026-11-21,A001,Arroz extra 5kg,web,3,28.50
+2026-11-21,A004,Leche evaporada 400g,web,2,4.20
+2026-11-22,A006,Detergente 1kg,whatsapp,3,15.00
+2026-11-23,A002,Aceite vegetal 1L,tienda,2,12.00
+2026-11-24,A003,Azúcar rubia 1kg,whatsapp,2,4.80
+2026-11-24,A010,Jabón de tocador x3,web,2,7.20
+2026-11-25,A001,Arroz extra 5kg,whatsapp,2,28.50
+2026-11-25,A006,Detergente 1kg,tienda,3,15.00
+2026-11-26,A005,Atún enlatado 170g,whatsapp,3,6.50
+2026-11-26,A008,Fideo tallarín 500g,whatsapp,2,3.50
+2026-11-27,A004,Leche evaporada 400g,whatsapp,2,4.20
+2026-11-27,A007,Papel higiénico x4,web,1,8.90
+2026-11-28,A001,Arroz extra 5kg,tienda,2,28.50
+2026-11-29,A002,Aceite vegetal 1L,whatsapp,1,12.00
+2026-11-30,A003,Azúcar rubia 1kg,tienda,2,4.80
+2026-11-30,A006,Detergente 1kg,whatsapp,3,15.00

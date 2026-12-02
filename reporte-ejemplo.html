@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Auditoría de tienda — Comercial Andina</title>
+<style>
+    *{box-sizing:border-box} body{font-family:system-ui,Arial,sans-serif;margin:0;
+    background:#f2f4f7;color:#1a2733} .wrap{max-width:920px;margin:0 auto;padding:24px}
+    header{background:#0e2a3f;color:#fff;border-radius:14px;padding:24px 28px}
+    header h1{margin:0 0 6px;font-size:26px} header p{margin:0;opacity:.85}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+    .kpi{background:#fff;border-radius:12px;padding:14px 18px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+    .kpi b{font-size:24px;display:block} .kpi span{color:#5a6b7a;font-size:13px}
+    .kpi.rojo b{color:#c0392b} .kpi.ambar b{color:#b7791f} .kpi.verde b{color:#1e7d46}
+    section{background:#fff;border-radius:12px;padding:18px 22px;margin:14px 0;
+    box-shadow:0 1px 3px rgba(0,0,0,.08)}
+    h2{margin:0 0 10px;font-size:18px} table{width:100%;border-collapse:collapse;font-size:14px}
+    th{text-align:left;color:#5a6b7a;border-bottom:2px solid #e3e8ee;padding:6px 8px}
+    td{padding:7px 8px;border-bottom:1px solid #eef1f4}
+    .tag{display:inline-block;padding:2px 9px;border-radius:20px;font-size:12px;font-weight:700}
+    .tag.rojo{background:#fdecea;color:#c0392b} .tag.ambar{background:#fdf3d7;color:#8a6100}
+    .tag.verde{background:#e6f4ea;color:#1e7d46} .tag.gris{background:#eceff1;color:#5a6b7a}
+    ul.rec{margin:6px 0;padding-left:20px} ul.rec li{margin:6px 0}
+    footer{color:#5a6b7a;font-size:12px;text-align:center;margin:18px 0}
+    .ok{color:#1e7d46}.aviso{color:#8a6100}.critico{color:#c0392b;font-weight:700}
+    </style></head>
+<body><div class="wrap">
+<header><h1>📦 Auditoría de tienda — Comercial Andina</h1>
+<p>Periodo: 2026-11-01 a 2026-11-30 (30 días) · Generado con retail-ops-kit</p></header>
+
+    <div class="kpis">
+      <div class="kpi"><b>S/ 1,313.70</b><span>Ingresos en 30 días</span></div>
+      <div class="kpi"><b>105</b><span>Unidades vendidas</span></div>
+      <div class="kpi"><b>8</b><span>Envíos en el periodo</span></div>
+      <div class="kpi rojo"><b>1</b><span>Quiebres de stock</span></div>
+      <div class="kpi ambar"><b>2</b><span>Productos con stock bajo</span></div>
+      <div class="kpi ambar"><b>2</b><span>Envíos atrasados</span></div>
+    </div>
+<section><h2>Quiebre de stock — se acabó y se sigue vendiendo <span class='tag rojo'>1 producto</span></h2><table><tr><th>Producto</th><th>Stock</th><th>Vendido 30d</th><th>Ritmo</th><th>Semanas de stock</th></tr><tr><td>Arroz extra 5kg</td><td>0</td><td>22</td><td>5.1/sem</td><td>0.0</td></tr></table></section>
+<section><h2>Stock bajo — queda menos de 1 semana <span class='tag ambar'>2 productos</span></h2><table><tr><th>Producto</th><th>Stock</th><th>Vendido 30d</th><th>Ritmo</th><th>Semanas de stock</th></tr><tr><td>Leche evaporada 400g</td><td>1</td><td>8</td><td>1.9/sem</td><td>0.5</td></tr><tr><td>Azúcar rubia 1kg</td><td>3</td><td>14</td><td>3.3/sem</td><td>0.9</td></tr></table></section>
+<section><h2>Stock muerto — sin ventas en 30 días <span class='tag gris'>1 producto</span></h2><table><tr><th>Producto</th><th>Stock</th><th>Vendido 30d</th><th>Ritmo</th><th>Semanas de stock</th></tr><tr><td>Café instantáneo 170g</td><td>15</td><td>0</td><td>0.0/sem</td><td>∞</td></tr></table></section>
+<section><h2>Envíos atrasados <span class='tag rojo'>2 pedidos</span></h2><table><tr><th>Pedido</th><th>Canal</th><th>Fecha prometida</th><th>Atraso</th></tr><tr><td>PED-102</td><td>whatsapp</td><td>2026-11-27</td><td>3 días</td></tr><tr><td>PED-103</td><td>whatsapp</td><td>2026-11-29</td><td>1 día</td></tr></table></section>
+<section><h2>Entregados con retraso</h2><table><tr><th>Pedido</th><th>Canal</th><th>Fecha prometida</th><th>Retraso</th></tr><tr><td>PED-105</td><td>whatsapp</td><td>2026-11-20</td><td>2 días tarde</td></tr></table></section>
+<section><h2>Ventas por canal</h2><table><tr><th>Canal</th><th>Unidades</th><th>Ingresos</th><th>Envíos atrasados</th></tr><tr><td>whatsapp</td><td>47</td><td>S/ 569.00</td><td>2</td></tr><tr><td>tienda</td><td>33</td><td>S/ 428.60</td><td>0</td></tr><tr><td>web</td><td>25</td><td>S/ 316.10</td><td>0</td></tr></table></section>
+<section><h2>Recomendaciones</h2><ul class='rec'><li>Reponer Arroz extra 5kg YA: stock en 0 y vendió 22 unidades en 30 días. Cada día sin stock es venta perdida.</li><li>Reponer Leche evaporada 400g: quedan 1 unidad y vende 1.9 por semana (menos de 1 semana de stock).</li><li>Reponer Azúcar rubia 1kg: quedan 3 unidades y vende 3.3 por semana (menos de 1 semana de stock).</li><li>Revisar Café instantáneo 170g: 15 unidades paradas y 0 ventas en 30 días. Valorar oferta, cambio de canal o dejar de reponerlo.</li><li>Atender el pedido PED-102 (whatsapp): prometido hace 3 días y aún no se entrega. Avisar al cliente.</li><li>Atender el pedido PED-103 (whatsapp): prometido hace 1 día y aún no se entrega. Avisar al cliente.</li><li>El canal que más vende es whatsapp (S/ 569.00 en 30 días). Si tiene atrasos, ahí está el mayor riesgo.</li></ul></section>
+
+<footer>Datos de demostración de una tienda ficticia. retail-ops-kit v1.0.0 — solo Python estándar.</footer>
+</div></body></html>
