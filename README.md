@@ -68,7 +68,7 @@ La lectura del ejemplo: **WhatsApp es el canal que más vende (S/ 569.00) pero t
 
 ### Reporte HTML de ejemplo
 
-![Reporte de ejemplo](captura-reporte.png)
+![Reporte de ejemplo](captura-reporte.jpg)
 
 El archivo `reporte-ejemplo.html` es el reporte generado con los datos de ejemplo: ábrelo en cualquier navegador, sin servidor.
 
@@ -124,7 +124,7 @@ retail-ops-kit/
 ├── stock.csv             # Stock de ejemplo (10 productos)
 ├── envios.csv            # Envíos de ejemplo (8 pedidos)
 ├── reporte-ejemplo.html  # Reporte generado con los datos de ejemplo
-├── captura-reporte.png   # Captura del reporte de ejemplo
+├── captura-reporte.jpg   # Captura del reporte de ejemplo
 └── README.md
 ```
 
